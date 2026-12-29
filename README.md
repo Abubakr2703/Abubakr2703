@@ -18,7 +18,6 @@
 - **Фон и интеграции** — Celery + RabbitMQ, REST, внешние API.
 - **Запуск** — Docker / Docker Compose, Nginx, Gunicorn, GitHub Actions, Linux, Git.
 - Выпускник Яндекс Практикума — «Python Backend-разработчик (расширенный)», 2026.
-- Студент ДГУ, выпуск 2028.
 
 ## Стек
 
