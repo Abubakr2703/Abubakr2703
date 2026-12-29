@@ -51,6 +51,8 @@
 | **[QRkot-spreadsheets](https://github.com/Abubakr2703/QRkot-spreadsheets)** | API благотворительных проектов: донаты с автоинвестированием, отчёт по закрытым проектам в xlsx на Яндекс Диск. | FastAPI, SQLAlchemy, Alembic, fastapi-users |
 | **[cat-charity-2](https://github.com/Abubakr2703/cat-charity-2)** | Бэкенд фонда: асинхронный PostgreSQL, инвестирование донатов между проектами в одной транзакции. | FastAPI, async SQLAlchemy |
 | **[taski-docker](https://github.com/Abubakr2703/taski-docker)** | Сервис планирования задач в Docker Compose (backend + frontend + Nginx-шлюз), CI с автодеплоем. | Django, DRF, Docker, Nginx, GitHub Actions |
+| **76_77_booking_seats_team_1** *командный, репозиторий приватный* | Сервис бронирования столиков в кафе. Pydantic-схемы, фоновые уведомления на Celery + RabbitMQ (новое бронирование, напоминания), Docker Compose для API, worker/beat, PostgreSQL и RabbitMQ, тесты матрицы ролей и прав доступа. | FastAPI, Pydantic, Celery, RabbitMQ, PostgreSQL, Docker |
+| **api-yamdb** *командный, репозиторий приватный* | REST API отзывов на произведения. Кастомная модель пользователя с ролями, регистрация с подтверждением по e-mail, JWT, права доступа, сериализаторы, пагинация, тесты. | Django, DRF, SimpleJWT, SQLite |
 | **[QuoteBot](https://github.com/Abubakr2703/QuoteBot)** | Telegram-бот с подборкой цитат. | Python, Telegram Bot API |
 
 ## Статистика
