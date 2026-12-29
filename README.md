@@ -55,7 +55,6 @@
 
 ## Статистика
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Abubakr2703&show_icons=true&theme=tokyonight&hide_border=true&locale=ru&hide=issues" alt="GitHub stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abubakr2703&layout=compact&theme=tokyonight&hide_border=true&locale=ru&langs_count=6" alt="Top languages" height="165">
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abubakr2703&theme=tokyonight" alt="GitHub profile summary" width="700">
 </p>
